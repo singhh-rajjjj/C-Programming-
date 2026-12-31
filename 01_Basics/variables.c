@@ -11,3 +11,4 @@ int main() {
 
     return 0;
 }
+// Practicing variables and data types.
