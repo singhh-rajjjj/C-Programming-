@@ -56,3 +56,6 @@ dkms.conf
 01_Basics/hello
 01_Basics/variables
 .vscode/
+.DS_Store
+*.dSYM/
+02_Operators/operators
